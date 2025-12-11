@@ -1,0 +1,2 @@
+decoder_hidden_dim: 3
+encoder_hidden_dim: 64
